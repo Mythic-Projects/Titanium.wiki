@@ -1,1 +1,1 @@
-Welcome to the Titanium wiki!
+Welcome to Titanium Wiki! Here you can see what commands, functionalities etc. Titanium implements. 
